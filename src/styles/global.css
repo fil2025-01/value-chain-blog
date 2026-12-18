@@ -499,6 +499,41 @@ footer {
   margin-bottom: 0;
 }
 
+/* GitHub-style alerts (> [!NOTE], > [!TIP], ...) */
+.prose .markdown-alert {
+  --alert-color: var(--accent-primary);
+  margin: 1.75rem 0;
+  padding: 1rem 1.35rem;
+  background: var(--bg-card);
+  border-left: 4px solid var(--alert-color);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  color: var(--text-secondary);
+}
+
+.prose .markdown-alert-note { --alert-color: #3b82f6; }
+.prose .markdown-alert-tip { --alert-color: #22c55e; }
+.prose .markdown-alert-important { --alert-color: #8b5cf6; }
+.prose .markdown-alert-warning { --alert-color: #f59e0b; }
+.prose .markdown-alert-caution { --alert-color: #ef4444; }
+
+.prose .markdown-alert-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--alert-color);
+  font-weight: 600;
+}
+
+.prose .markdown-alert-title svg {
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.prose .markdown-alert > p:last-child {
+  margin-bottom: 0;
+}
+
 /* Inline Code */
 .prose :not(pre) > code {
   font-family: var(--font-mono);
